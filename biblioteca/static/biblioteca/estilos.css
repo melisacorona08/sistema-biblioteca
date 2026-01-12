@@ -1,0 +1,28 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-title {
+    color: #007bff;
+}
+
+.btn-sm {
+    margin-right: 5px;
+}
+
+.border-bottom {
+    border-color: #dee2e6 !important;
+}
+
+.d-flex.align-items-center {
+    padding: 10px 0;
+}
+
+.d-flex.align-items-center > div {
+    padding: 0 10px;
+}
